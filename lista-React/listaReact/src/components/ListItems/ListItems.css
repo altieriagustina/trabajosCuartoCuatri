@@ -1,0 +1,12 @@
+.list-items {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: justify;
+}
+
+.item {
+  border: 3px solid #fa5454;
+  margin: 10px;
+  padding: 10px;
+  background-color: #f5cbcb;
+}

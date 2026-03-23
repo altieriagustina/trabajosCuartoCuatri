@@ -1,0 +1,27 @@
+.nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  padding: 20px;
+  background: #0f172a; 
+  position: sticky;
+  top: 0;
+}
+
+.nav-link {
+  position: relative;
+  text-decoration: none;
+  color: #e2e8f0;
+  font-size: 1.1rem;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #38bdf8; 
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
